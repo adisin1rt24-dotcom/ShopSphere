@@ -1,0 +1,6 @@
+{
+  "name": "ShopSphere",
+  "description": "ShopSphere — Smart Shopping Experience. Shop Smarter, Discover More, and Experience Seamless Shopping All in One Place.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
